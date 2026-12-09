@@ -7,13 +7,11 @@ pub const KEYS: &str = "space pause  ←/→ prev/next  ↑/↓ volume  q quit";
 
 /// Printed once at startup, above the status line.
 pub const LOGO: &str = r#"
-       _.-"""""-._
-     .'   _.-"-._  '.
-    /    /  .-.  \   \
-   |    |  ( o )  |   |     lplay
-    \    \  '-'  /   /
-     '.   '-._.-'  .'
-       '-._____.-'
+   _.-""-._
+  / .-""-. \
+ |  | () |  |   lplay
+  \ '-..-' /
+   '-.__.-'
 "#;
 
 /// Directory -> its audio files in name order (album track order); file -> itself.
