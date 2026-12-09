@@ -5,6 +5,7 @@
 A minimal, hotkey-driven audio player for the terminal. `cd` into an album, run `lplay`, and listen.
 
 [![ci](https://github.com/jaredforth/lplay/actions/workflows/ci.yml/badge.svg)](https://github.com/jaredforth/lplay/actions/workflows/ci.yml)
+[![crates.io](https://img.shields.io/crates/v/lplay)](https://crates.io/crates/lplay)
 [![coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](.github/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
 
@@ -31,7 +32,13 @@ $ lplay
 
 ## Install
 
-From source (needs a recent stable Rust toolchain):
+From [crates.io](https://crates.io/crates/lplay) (needs a recent stable Rust toolchain):
+
+```
+cargo install lplay
+```
+
+Or from source:
 
 ```
 git clone https://github.com/jaredforth/lplay
