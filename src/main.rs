@@ -52,7 +52,7 @@ fn main() {
     while !sink.empty() {
         let i = names.len() - sink.len();
         let paused = if sink.is_paused() { "⏸" } else { "▶" };
-        write!(out, "\r\x1b[2K{paused} {}/{} {}  vol {vol}%   [{KEYS}]", i + 1, names.len(), names[i]).ok();
+        write!(out, "\r\x1b[2K◉ {paused} {}/{} {}  vol {vol}%   [{KEYS}]", i + 1, names.len(), names[i]).ok();
         out.flush().ok();
         // poll timeout doubles as the refresh tick, so the track name updates when a song ends
         if !event::poll(Duration::from_millis(250)).unwrap_or(false) { continue; }
