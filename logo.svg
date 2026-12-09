@@ -1,7 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="128" height="128">
-  <circle cx="50" cy="50" r="48" fill="#111"/>
-  <circle cx="50" cy="50" r="38" fill="none" stroke="#333" stroke-width="1.5"/>
-  <circle cx="50" cy="50" r="28" fill="none" stroke="#333" stroke-width="1.5"/>
-  <circle cx="50" cy="50" r="14" fill="#e8553d"/>
-  <circle cx="50" cy="50" r="3" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="128" height="128" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <!-- wobble every stroke a little, like pen on paper -->
+    <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+    </filter>
+  </defs>
+  <g filter="url(#rough)">
+    <!-- scribbled coral label -->
+    <path d="M60 46c8-1 14 5 14 13s-6 15-14 14-14-6-14-14 6-12 14-13z" fill="#f2735c" stroke="#f2735c" stroke-width="3"/>
+    <path d="M49 55l9-7M47 62l17-13M50 69l22-18M56 73l17-14" stroke="#c4432e" stroke-width="1.3"/>
+    <!-- outer edge, drawn twice and not quite closing -->
+    <path d="M60 9c28-1 50 21 50 50 1 29-22 51-50 51S9 90 10 60C10 33 32 10 60 9z" stroke="#1f1f1f" stroke-width="3.4"/>
+    <path d="M58 11c26-2 49 20 48 47 2 27-20 50-47 50" stroke="#1f1f1f" stroke-width="1.5" opacity=".6"/>
+    <!-- grooves: broken arcs -->
+    <path d="M60 23c20-1 37 15 37 36" stroke="#1f1f1f" stroke-width="1.6"/>
+    <path d="M97 63c-2 19-18 34-38 34" stroke="#1f1f1f" stroke-width="1.6"/>
+    <path d="M55 97C36 95 23 80 23 60" stroke="#1f1f1f" stroke-width="1.6"/>
+    <path d="M24 53c3-17 17-29 32-30" stroke="#1f1f1f" stroke-width="1.6"/>
+    <path d="M60 33c14 0 26 11 26 26M85 64c-3 13-13 22-26 22M50 85c-11-3-17-12-17-25" stroke="#1f1f1f" stroke-width="1.3" opacity=".7"/>
+    <!-- shine -->
+    <path d="M30 34c5-8 12-13 19-15" stroke="#1f1f1f" stroke-width="2.2" opacity=".5"/>
+    <!-- spindle hole -->
+    <path d="M60 56c3 0 4 2 4 4s-2 4-4 4-4-2-4-4 2-4 4-4z" fill="#fff" stroke="#1f1f1f" stroke-width="2"/>
+  </g>
 </svg>

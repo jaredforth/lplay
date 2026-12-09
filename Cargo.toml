@@ -2,11 +2,11 @@
 name = "lplay"
 version = "0.1.0"
 edition = "2024"
-description = "Minimal hotkey-driven command line audio player: cd into an album and play"
+description = "Minimal hotkey-driven terminal audio player: cd into an album and press play"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/jaredforth/lplay"
 readme = "README.md"
-keywords = ["audio", "player", "cli", "repl", "music"]
+keywords = ["audio", "player", "cli", "music", "tui"]
 categories = ["command-line-utilities", "multimedia::audio"]
 
 [dependencies]
