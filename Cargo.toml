@@ -2,6 +2,12 @@
 name = "lplay"
 version = "0.1.0"
 edition = "2024"
+description = "Minimal command line audio player: cd into an album and play"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/jaredforth/lplay"
+readme = "README.md"
+keywords = ["audio", "player", "cli", "repl", "music"]
+categories = ["command-line-utilities", "multimedia::audio"]
 
 [dependencies]
 rodio = "0.20"
