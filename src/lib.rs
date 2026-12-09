@@ -5,6 +5,17 @@ use std::{fs::File, io::BufReader, path::Path};
 pub const EXTS: [&str; 6] = ["mp3", "flac", "wav", "ogg", "m4a", "aac"];
 pub const KEYS: &str = "space pause  ←/→ prev/next  ↑/↓ volume  q quit";
 
+/// Printed once at startup, above the status line.
+pub const LOGO: &str = r#"
+       _.-"""""-._
+     .'   _.-"-._  '.
+    /    /  .-.  \   \
+   |    |  ( o )  |   |     lplay
+    \    \  '-'  /   /
+     '.   '-._.-'  .'
+       '-._____.-'
+"#;
+
 /// Directory -> its audio files in name order (album track order); file -> itself.
 pub fn expand(path: &str) -> Vec<String> {
     let Ok(rd) = std::fs::read_dir(path) else { return vec![path.into()] };

@@ -11,6 +11,15 @@ A minimal, hotkey-driven audio player for the terminal. `cd` into an album, run 
 ```
 $ cd ~/Music/Kind\ of\ Blue
 $ lplay
+
+       _.-"""""-._
+     .'   _.-"-._  '.
+    /    /  .-.  \   \
+   |    |  ( o )  |   |     lplay
+    \    \  '-'  /   /
+     '.   '-._.-'  .'
+       '-._____.-'
+
 ◉ ▶ 2/5 02 Freddie Freeloader.flac  vol 100%   [space pause  ←/→ prev/next  ↑/↓ volume  q quit]
 ```
 

@@ -1,6 +1,6 @@
 //! Thin terminal shell: audio device, raw mode, event loop. All logic lives in lib.rs (tested).
 use crossterm::{event::{self, Event}, terminal};
-use lplay::{action, playable, Player};
+use lplay::{action, playable, Player, LOGO};
 use rodio::{OutputStream, Sink};
 use std::{io::{stdout, Write}, time::Duration};
 
@@ -16,6 +16,7 @@ fn main() {
     let tracks = playable(&args);
     if tracks.is_empty() { eprintln!("no playable audio files"); std::process::exit(1); }
 
+    print!("{LOGO}\n"); // before raw mode, so plain \n still returns the carriage
     terminal::enable_raw_mode().expect("raw mode");
     let _raw = RawMode;
     let new_sink = || Sink::try_new(&handle).expect("sink");
